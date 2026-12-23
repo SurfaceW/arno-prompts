@@ -8,3 +8,4 @@
 
 ---
 
+Based on everything you know about me, roast and don’t hold back. Say it in Chinese slung just like this, but add way more Chinese swear words
